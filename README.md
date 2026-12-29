@@ -65,6 +65,27 @@ vise.events.emit("training.small", {
 `src/gym_training.cpp` is one file. Build it as a 64-bit DLL with C++20 and VISE's `sdk/include`, and name it `gym_training.asi`.
 `tests/gym_training.test.luau` runs in VISE's own mod tester (`vise-mod-test`).
 
+## Works together with
+
+- **[Immersive Bodies](https://github.com/MasterRoshiHehe/Immersive-Bodies)**: What she trains decides which muscles grow on her body. Immersive Gym Training needs Immersive Bodies.
+- **[Open RaceMenu Port](https://github.com/MasterRoshiHehe/Open-RaceMenu-Port)**: A page in the menu with a bar for each muscle. Optional.
+- **[Immersive Skate](https://github.com/MasterRoshiHehe/Immersive-Skate)**: Skating trains her muscles a tiny bit, within the same daily limit as climbing and fighting. Optional.
+
+## My other Leonida mods
+
+- [Immersive Bodies](https://github.com/MasterRoshiHehe/Immersive-Bodies): CBBE bodies with physics, soft breasts, muscles that grow and body presets
+- [Immersive Clothing](https://github.com/MasterRoshiHehe/Immersive-Clothing): keeps clothes out of her body and out of each other
+- [Open RaceMenu Port](https://github.com/MasterRoshiHehe/Open-RaceMenu-Port): a character editor and outfit menu
+- [More Outfit Slots](https://github.com/MasterRoshiHehe/More-Outfit-Slots): more places to save outfits, on the phone
+- [Immersive Keep Outfit](https://github.com/MasterRoshiHehe/Immersive-Keep-Outfit): she keeps her outfit after loading and after missions
+- [Immersive Hair Growth](https://github.com/MasterRoshiHehe/Immersive-Hair-Growth): hair that grows with time
+- [Immersive Needs](https://github.com/MasterRoshiHehe/Immersive-Needs): hunger and thirst
+- [Immersive Showers](https://github.com/MasterRoshiHehe/Immersive-Showers): a free camera in the shower, and a towel afterwards
+- [Immersive Shop Hours](https://github.com/MasterRoshiHehe/Immersive-Shop-Hours): shops close at night
+- [Immersive Mod Wheel](https://github.com/MasterRoshiHehe/Immersive-Mod-Wheel): a MODS tab in the game's own wheel
+- [Immersive Skate](https://github.com/MasterRoshiHehe/Immersive-Skate): Skate 3 skateboarding, with the board as a weapon too
+- [Immersive OStim](https://github.com/MasterRoshiHehe/Immersive-OStimLeonida): OStimGTA with the game's own look and controls (adults only)
+
 ## Credits
 
 - **letilav0**: [VISE](https://github.com/letilav0/VISE), whose list of the game's functions showed where the gym reports.
