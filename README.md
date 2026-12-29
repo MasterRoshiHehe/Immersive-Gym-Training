@@ -65,6 +65,14 @@ vise.events.emit("training.small", {
 `src/gym_training.cpp` is one file. Build it as a 64-bit DLL with C++20 and VISE's `sdk/include`, and name it `gym_training.asi`.
 `tests/gym_training.test.luau` runs in VISE's own mod tester (`vise-mod-test`).
 
+## Settings for mods by others
+
+The version is the one it is played with. Others may work too. Close the game before you change an `.ini`.
+
+| Mod | What happens | Settings |
+|---|---|---|
+| [More Jacked](https://github.com/1FalseMemory/more-jacked) | Both listen at the same place in the game. | **Take it out** |
+
 ## Works together with
 
 - **[Immersive Bodies](https://github.com/MasterRoshiHehe/Immersive-Bodies)**: What she trains decides which muscles grow on her body. Immersive Gym Training needs Immersive Bodies.
